@@ -1,0 +1,19 @@
+rank,antibody,group,iptm,total_antigen_contacts,heavy_antigen_contacts,light_antigen_contacts,paratope_bias,percentile
+1,csv_03_acagctaagactacaa_e19_b,Other,0.39,5,4,1,4.0,97.22222222222221
+2,gsrs_osemitamab,⭐ TARGET,0.4,5,4,1,4.0,97.22222222222221
+3,csv_01_aatcggtgtgcatcta_e38_b,Other,0.48,4,2,2,1.0,75.0
+4,csv_14_tcggtaaagcgtttac_e38_b,Other,0.41,4,3,1,3.0,75.0
+5,csv_04_agaataggttatgcgt_e19_b,Other,0.38,4,3,1,3.0,75.0
+6,gsrs_omectatug,⭐ TARGET,0.4,4,3,1,3.0,75.0
+7,csv_07_ctacgtctcaccctca_e19_b,Other,0.39,4,3,1,3.0,75.0
+8,csv_15_tgcgtggcatgagcga_e38_b,Other,0.4,4,2,2,1.0,75.0
+9,gsrs_zolbetuximab,⭐ TARGET,0.4,3,1,2,0.5,50.0
+10,csv_08_ctcagaacacttctgc_e38_b,Other,0.42,3,2,1,2.0,50.0
+11,csv_05_agggagtgtggcaaac_e38_fu1,Other,0.39,3,2,1,2.0,50.0
+12,csv_02_acaccaatcgaatgct_e19_b,Other,0.4,2,1,1,1.0,22.22222222222222
+13,csv_11_gtagtcatcgtacggc_e38_fu1,Other,0.41,2,1,1,1.0,22.22222222222222
+14,csv_12_tcaacgacaccgctag_e38_b,Other,0.37,2,1,1,1.0,22.22222222222222
+15,csv_13_tcagatgagttgagat_e30_b,Other,0.41,2,1,1,1.0,22.22222222222222
+16,csv_09_cttaactcatcgggtc_e38_fu1,Other,0.42,2,1,1,1.0,22.22222222222222
+17,csv_06_catgacacaaactgtc_e38_fu1,Other,0.43,2,1,1,1.0,22.22222222222222
+18,csv_10_gatgctagtaccatca_e38_fu1,Other,0.4,2,2,0,2.0,22.22222222222222

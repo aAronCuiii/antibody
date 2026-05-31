@@ -1,0 +1,21 @@
+.DS_Store
+._*
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+**/__pycache__/
+*.pyc
+ProAffinity-GNN_inference/result_*.txt
+
+# Large generated data/artifacts
+data/A6/
+model/a6_poc_rmsf/
+*.zip
+*.tar
+*.tar.gz
+*.zst
+*.a3m
+*.pt
+*.pth
+*.pkl
+*.safetensors

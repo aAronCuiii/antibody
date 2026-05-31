@@ -1,0 +1,38 @@
+.DS_Store
+._*
+
+# Python/runtime caches
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Large generated AF3/WALLE/AlphaBridge outputs
+**/af3_outputs/
+**/alphabridge_outputs/
+**/tmp_walle_conversion/
+**/walle_predictions/
+**/runs/
+**/output/
+
+# Checkpoints, trained models, embeddings, and binary datasets
+**/checkpoint/
+**/checkpoints/
+**/ckpts/
+**/model/a6_poc_rmsf/
+**/data/A6/
+**/data/local/
+*.pt
+*.pth
+*.pkl
+*.safetensors
+
+# Archives, MSA files, and bulky AF output JSONs
+*.zip
+*.tar
+*.tar.gz
+*.zst
+*.a3m
+*_full_data_*.json
+*full_data*.json

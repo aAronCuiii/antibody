@@ -1,0 +1,39 @@
+name: alphabridge
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python
+  - python=3.11
+  - pip
+  - setuptools
+  - wheel
+
+  # Scientific computing (let conda resolve versions)
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+
+  # Visualization
+  - matplotlib
+  - seaborn
+  - pillow
+
+  # Network analysis
+  - networkx
+  - python-igraph
+
+  # Biology
+  - biopython
+
+  # Install everything else via pip to avoid conflicts
+  - pip:
+      - bottleneck>=1.4.2
+      - numexpr>=2.8.4
+      - joblib>=1.4.2
+      - pdbecif>=1.5
+      - pycirclize>=1.9.1
+      - texttable>=1.7.0
+      - threadpoolctl>=3.5.0
+      - unicodedata2>=15.1.0
